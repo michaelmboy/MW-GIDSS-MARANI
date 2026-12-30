@@ -1,0 +1,23 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Private credentials
+.env
+.streamlit/secrets.toml
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Backup files
+app_v1_working_backup.py
+MW_GIDSS_Marani_Analysis_Workbook_v1_backup.xlsx
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
